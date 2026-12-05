@@ -1,0 +1,15 @@
+/* ---------- Page: near-black stage with a faint rose-tinted radial light ---------- */
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#050505;touch-action:none;-webkit-tap-highlight-color:transparent}
+body{
+  background:radial-gradient(ellipse 62% 56% at 50% 40%,#1d0b12 0%,#0c0508 48%,#050505 82%);
+  font-family:"Cormorant Garamond","Iowan Old Style",Georgia,serif;color:#ead9dc;
+}
+#art{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);bottom:118px;width:100%;height:auto}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+/* ---------- The personal message (edit the text in CONFIG below) ---------- */
+#msg{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 30px);text-align:center;padding:0 28px;pointer-events:none}
+#msg p{font-size:clamp(19px,2.7vw,28px);font-style:italic;font-weight:300;letter-spacing:.03em;line-height:1.45;opacity:0;transition:opacity 3.5s ease}
+#msg small{display:block;margin-top:14px;font-size:15px;font-style:italic;letter-spacing:.14em;color:#b58a95;opacity:0;transition:opacity 3s ease}
+#msg .on{opacity:.9}#msg small.on{opacity:.6}
+@media (prefers-reduced-motion:reduce){#msg p,#msg small{transition-duration:.4s}}
